@@ -13,8 +13,8 @@ application:
 services:
   gocd-server:
     user: 1000
-    # upstream: docker.io/gocd/gocd-server:v26.2.0
-    image: registry.lazycat.cloud/czyt/gocd/gocd-server:232f7e7c00d23611
+    # upstream: docker.io/gocd/gocd-server:v26.3.0
+    image: registry.lazycat.cloud/czyt/gocd/gocd-server:d9b7cf22b5579d43
     binds:
       - /lzcapp/var/godata:/godata
       - /lzcapp/var/home:/home/go
